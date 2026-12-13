@@ -8,8 +8,8 @@ window.APP_CONFIG = {
   defaultPrefix: "",
   defaultPassword: "keke123!",
 
-  // OWNER ONLY — never give to Person 1/2/3. Required to change unlock password.
-  ownerPin: "priveir143!",
+  // Private PIN lives only in the Worker variable OWNER_PIN.
+  ownerPin: "",
 
   contactAdminLabel: "Contact Admin",
   contactAdminLink: "https://t.me/grashiex",
